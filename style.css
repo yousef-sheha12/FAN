@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(23, 3, 49);
+    transition: all 1s;
+}
+#all{
+    /* transform: translate(50% , 50%); */
+    position: absolute;
+    top: 30%;
+    left: 40%;
+    background-color: rgb(40, 12, 85);
+    padding: 30px;
+    border-radius: 50px;
+    width: 400px;
+    height: 400px;
+    transition: all 1s;
+}
+#head{
+    color: aliceblue;
+    padding: 20px;
+    margin-left: 80px;
+    transition: all 1s;
+    margin-top: 50px;
+}
+#buttons{
+    margin-top: 70px;
+}
+#all button{
+    border: none;
+    background:none;
+    background-color: rgb(22, 112, 37);
+    border-radius: 10px;
+    margin-top: 70px;
+    padding: 12px;
+    color: aliceblue;
+    margin-left: 40px;
+    cursor: pointer;
+    transition: all 1s;
+}
